@@ -1,0 +1,73 @@
+import { RecipeData } from '../types';
+
+export const recipeData: RecipeData = [
+  {
+    id: 1,
+    title: 'Fluffy Coconut Pancakes',
+    image: 'https://images.pexels.com/photos/376464/pexels-photo-376464.jpeg?auto=compress&cs=tinysrgb&w=600',
+    time: '25 min',
+    servings: 4,
+    rating: 4.8,
+    difficulty: 'Easy',
+    calories: 520,
+    description: 'Light, fluffy, and incredibly delicious coconut pancakes perfect for weekend breakfast. These pancakes are made with coconut milk and shredded coconut for an amazing tropical flavor.',
+    ingredients: [
+      { name: 'All-purpose flour', amount: '2', unit: 'cups', grams: 240 },
+      { name: 'Coconut milk', amount: '1.5', unit: 'cups', grams: 360 },
+      { name: 'Large eggs', amount: '2', unit: 'large', grams: 100 },
+      { name: 'Sugar', amount: '3', unit: 'tbsp', grams: 36 },
+      { name: 'Baking powder', amount: '2', unit: 'tsp', grams: 8 },
+      { name: 'Salt', amount: '0.5', unit: 'tsp', grams: 3 },
+      { name: 'Shredded coconut', amount: '0.5', unit: 'cup', grams: 40 },
+      { name: 'Vanilla extract', amount: '1', unit: 'tsp', grams: 4 },
+    ],
+    instructions: [
+      {
+        step: 1,
+        title: 'Mix dry ingredients',
+        text: 'In a large bowl, whisk together flour, sugar, baking powder, and salt until well combined.',
+        image: 'https://images.pexels.com/photos/4198013/pexels-photo-4198013.jpeg?auto=compress&cs=tinysrgb&w=400',
+        duration: '2 min',
+      },
+      {
+        step: 2,
+        title: 'Combine wet ingredients',
+        text: 'In another bowl, combine coconut milk, eggs, and vanilla extract. Whisk until smooth and well blended.',
+        image: 'https://images.pexels.com/photos/8105262/pexels-photo-8105262.jpeg?auto=compress&cs=tinysrgb&w=400',
+        duration: '3 min',
+      },
+      {
+        step: 3,
+        title: 'Make the batter',
+        text: 'Pour wet ingredients into dry ingredients and stir until just combined. Don\'t overmix. Fold in shredded coconut.',
+        image: 'https://images.pexels.com/photos/5876695/pexels-photo-5876695.jpeg?auto=compress&cs=tinysrgb&w=400',
+        duration: '2 min',
+      },
+      {
+        step: 4,
+        title: 'Heat the pan',
+        text: 'Heat a non-stick pan or griddle over medium heat. Lightly grease with butter or cooking spray.',
+        image: 'https://images.pexels.com/photos/8105348/pexels-photo-8105348.jpeg?auto=compress&cs=tinysrgb&w=400',
+        duration: '2 min',
+      },
+      {
+        step: 5,
+        title: 'Cook the pancakes',
+        text: 'Pour 1/4 cup of batter for each pancake. Cook until bubbles form on surface (2-3 min), then flip and cook until golden brown.',
+        image: 'https://images.pexels.com/photos/376464/pexels-photo-376464.jpeg?auto=compress&cs=tinysrgb&w=400',
+        duration: '4 min per batch',
+      },
+    ],
+    nutrition: {
+      calories: 520,
+      protein: 12,
+      carbs: 65,
+      fat: 24,
+      fiber: 3,
+      sugar: 8,
+      sodium: 320,
+    },
+    allergens: ['Gluten', 'Eggs', 'May contain nuts'],
+    tags: ['Breakfast', 'Vegetarian', 'Coconut', 'Pancakes'],
+  },
+];
